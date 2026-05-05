@@ -1,0 +1,86 @@
+body{
+    margin:0;
+    padding-top: 200px;
+    text-align: center;
+}
+
+.menu{
+    list-style: none;
+    position: absolute;
+    top:10px;
+    right: 30px;
+    z-index: 10;
+    cursor:pointer;
+}
+
+.links{
+    float: left;
+    padding: 5px 9px;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 20px;
+}
+
+a{
+color: blue;
+text-decoration: none;
+}
+
+a:hover{
+    color:black;
+}
+
+.space-fotoperfil{
+    display: table-cell;
+    vertical-align: middle;
+}
+
+.foto-perfil{
+    width: 25%;
+    height: 50%;
+    border-radius:50%;
+}
+
+#apresentacao{
+    position:absolute;
+    bottom:0;
+    background:linear-gradient(green 0%, red 100%);
+    display: table;
+    width: 100%;
+    height: 100%;
+}
+
+h1{
+    font-size: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 300;
+}
+
+.line{
+    height:6px;
+    background-color: black;
+    width:70px;
+    margin:8px auto;
+}
+
+#nome{
+   /* .audiowide-regular */
+  font-family: "Audiowide", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 50px;
+}
+
+#contato{
+    padding:50px;
+    background-color: cadetblue;
+}
+
+#contato p{
+    font-size: 20px;
+}
+
+#contato i{
+    margin-right: 10px;
+    color:chartreuse;
+
+}
